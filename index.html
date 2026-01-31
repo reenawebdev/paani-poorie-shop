@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <section>
+        <div>
+            <h1> SATHISH PAANI POORIE</h1>
+            <p>Timing:9am to 5pm</p>
+            <p>Shop closed on every friday!!!</p>
+            <img style="width:400px;" src="images/istockphoto-1314204722-1024x1024.jpg" alt="paani poorie" />
+            <div>
+                <input id="reena" type="number" name="reena" placeholder="count of person 1" />
+                <input id="dhans" type="number" name="dhans" placeholder="count of person 2" />
+                <input id="jana" type="number" name="jana" placeholder="count of person 3" />
+                <p id="result">loding...</loading>
+                </p>
+            </div>
+            <button onclick="getfood()">click here</button>
+            <script>
+
+                function getfood() {
+
+                    let person_1 = Number(document.getElementById("reena").value);
+                    console.log(person_1)
+                    let person_2 = Number(document.getElementById("dhans").value);
+                    let person_3 = Number(document.getElementById("jana").value);
+                    let total = person_1+person_2+person_3;
+                    console.log(total)
+                    let paani_poorie;
+
+                    if (total <= 150) {
+                        paani_poorie = "paani poories not finished"
+                    }
+                    else {
+                        paani_poorie = "all poories are finished"
+                    }
+                    let result = document.getElementById("result");
+                    result.innerHTML = paani_poorie;
+                }
+            </script>
+        </div>
+    </section>
+
+</body>
+
+</html>
